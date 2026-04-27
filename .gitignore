@@ -1,0 +1,4 @@
+.mcp.json
+.claude/
+.DS_Store
+node_modules/
